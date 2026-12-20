@@ -1,2 +1,0 @@
-print("Shilpa")
-print("pal")
